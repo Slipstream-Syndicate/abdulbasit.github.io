@@ -3,397 +3,266 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdul Basit · Software Developer</title>
     <meta
-      name="keywords"
-      content="Abdul Basit, Frontend Development, Student, Backend Development, Data Analyst, Python, C, JS, HTML, CSS "
+      name="description"
+      content="Abdul Basit — 4th-year Computing Science student at the University of Alberta building full-stack and AI-powered software. Seeking co-op/internship terms starting January or May 2027."
     />
-    <title>Porfolio - Abdul Basit</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    <meta property="og:title" content="Abdul Basit · Software Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack & AI engineering. CS @ University of Alberta. Open to co-op terms from Jan/May 2027."
     />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script>
+      // Apply saved theme before paint to avoid a flash
+      (function () {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
   </head>
-  <body oncontextmenu="return false">
-    <header>
-      <nav>
-        <a data-tab="intro">Home</a>
-        <a data-tab="experience">Experience</a>
-        <a data-tab="skill">Skill</a>
-        <a data-tab="project">Projects</a>
-        <a data-tab="contact">Contact</a>
-      </nav>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="top">
+      <div class="wrap nav-inner">
+        <a href="#top" class="logo" aria-label="Home">AB<span>.</span></a>
+        <nav aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
     </header>
 
-    <div class="tab" id="intro">
-      <div class="container">
-        <div class="avatar-box">
-          <div class="avatar-img">
-            <img src="images/AB2-nobg.png" />
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero wrap">
+        <p class="status reveal"><span class="dot"></span>Open to co-op / internships · Jan or May 2027</p>
+        <h1 class="reveal">
+          Abdul Basit
+          <span class="muted">builds reliable full-stack &amp; AI-powered software.</span>
+        </h1>
+        <p class="lede reveal">
+          4th-year Computing Science student (Software Practice Co-op) at the
+          University of Alberta. I ship production-minded apps — tested, secured,
+          containerized — with React, FastAPI, TypeScript and LLM APIs.
+        </p>
+        <div class="cta reveal">
+          <a class="btn primary" href="#projects">View my work</a>
+          <a class="btn" href="Abdul_Basit_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+          <div class="socials">
+            <a href="https://github.com/Slipstream-Syndicate" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abdul-basit-004020709m/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            </a>
+            <a href="mailto:abbasit0207@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </a>
           </div>
         </div>
-        <div class="content">
-          <div class="name text-gradient">ABDUL BASIT</div>
-          <div class="job">
-            I'm a
-            <span style="--i: 4" text-data="Student">Student</span>
-            <span style="--i: 3" text-data="Frontend Developer"
-              >Frontend Developer</span
-            >
-            <span style="--i: 2" text-data="Backend Developer"
-              >Backend Developer</span
-            >
-            <span style="--i: 1" text-data="Data Analyst">Data Analyst</span>
-          </div>
-          <div class="des">
-            Currently Studying at the University of Alberta, looking forward to
-            making meaningful connections. Open to oppurtunities for exploration
-            and learning.
-            <br />
-            <a class="text-gradient" data-tab="skill">See my Skills</a>
-          </div>
-          <i class="fa-solid fa-quote-right"></i>
+
+        <dl class="stats reveal">
+          <div><dt>200+</dt><dd>pytest tests in PromptlyHired</dd></div>
+          <div><dt>1,277</dt><dd>courses parsed by Course Planner</dd></div>
+          <div><dt>131</dt><dd>tests guarding the AI Review Agent</dd></div>
+          <div><dt>4th yr</dt><dd>CS @ University of Alberta</dd></div>
+        </dl>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — Selected work</span>
+          <h2>Projects</h2>
         </div>
-      </div>
-    </div>
 
-    <div class="tab" id="experience">
-      <div class="container">
-        <div class="list">
-          <div class="item">
-            <div class="time">2023</div>
-            <i class="fa-solid fa-school-flag"></i>
-            <div class="content">
-              <div class="job">School Graduate</div>
-              <div class="company">Indian School Al-Ghubra</div>
-              <div class="des">
-                <!-- 15 -->
-                Graduated from Indian School Al-Ghubra on May 12, 2023 in the
-                Sultanate of Oman. Member of the Prefectorial Body 2022-2023
-              </div>
-            </div>
+        <article class="project featured reveal">
+          <div class="project-meta">
+            <span class="date">Sep 2026</span>
+            <span class="tag-live">Live</span>
           </div>
+          <h3>PromptlyHired <span class="muted">— Job Application Tracker</span></h3>
+          <p>
+            Full-stack PWA with a live job feed (Adzuna, Himalayas), resume-to-job
+            match scoring, and a stage-based application pipeline with full status history.
+            Gemini powers match analysis, resume tailoring and cover letters.
+          </p>
+          <ul class="points">
+            <li>Prompt-injection defenses: fixed-schema outputs, score clamping, server-side field locking; model fallback + caching to stay in free-tier quotas.</li>
+            <li>bcrypt, rotating JWT refresh tokens, rate limiting and SSRF protection on pasted links.</li>
+            <li>200+ pytest tests on real Postgres, GitHub Actions CI with Alembic migration checks, Dockerized.</li>
+          </ul>
+          <ul class="tags">
+            <li>React 19</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Gemini API</li><li>GitHub Actions</li>
+          </ul>
+          <div class="links">
+            <a href="https://promptlyhired.netlify.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/Slipstream-Syndicate1/PromptlyHired" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </article>
 
-          <div class="item">
-            <div class="time">2023</div>
-            <i class="fa-solid fa-school-flag"></i>
-            <div class="content">
-              <div class="job">University Student</div>
-              <div class="company">University of Alberta - Current</div>
-              <div class="des">
-                <!-- 15 -->
-                Pursuing BSc in Computing Science with Specialization. Currently
-                in 2nd year (2025).
-              </div>
+        <div class="grid">
+          <article class="project reveal">
+            <div class="project-meta"><span class="date">Aug 2026</span></div>
+            <h3>UAlberta Course Planner</h3>
+            <p>
+              Python scraper + recursive-descent parser that turns prerequisite text for
+              1,277 courses across 31 subjects into AND/OR/level-minimum boolean trees,
+              served by a client-side React app that answers “how do I get into course X?”.
+            </p>
+            <ul class="points">
+              <li>92-assertion golden test set and whole-dataset audits.</li>
+              <li>Every course flagged parsed / partial / unparsed so the UI never overstates confidence.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>BeautifulSoup</li><li>React</li><li>Tailwind</li></ul>
+            <div class="links">
+              <a href="https://github.com/Slipstream-Syndicate/UAlberta-Course-Planner" target="_blank" rel="noopener">Source ↗</a>
             </div>
-          </div>
+          </article>
 
-          <div class="item">
-            <div class="time">2024</div>
-            <i class="fa-solid fa-briefcase"></i>
-            <div class="content">
-              <div class="job">Data Entry and Analyst</div>
-              <div class="company">Internship - June - August</div>
-              <div class="des">
-                <!-- 15 -->
-                Managed Data Entry. Analyzed Data Pools and eliminated errors in
-                Data Recording and DBMS system.
-              </div>
-            </div>
-          </div>
+          <article class="project reveal">
+            <div class="project-meta"><span class="date">Jul 2026</span></div>
+            <h3>AI Review Response Agent</h3>
+            <p>
+              Self-hosted agent that drafts and auto-posts personalized replies to customer
+              reviews — routing low ratings to an internal inbox and high ratings to a public showcase.
+            </p>
+            <ul class="points">
+              <li>Guardrail pipeline checks every draft for PII leaks, compensation promises and competitor mentions; failures regenerate or go to human review.</li>
+              <li>Crash-resumable queue, HMAC-signed webhooks, admin dashboard, 131 tests.</li>
+            </ul>
+            <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Anthropic / OpenAI</li></ul>
+          </article>
 
-          <div class="item">
-            <div class="time">2024</div>
-            <i class="fa-solid fa-briefcase"></i>
-            <div class="content">
-              <div class="job">Marketing Salesman - June - August</div>
-              <div class="company">Gamez Store</div>
-              <div class="des">
-                <!-- 15 -->
-                Managed and escalated product sales.
-              </div>
-            </div>
-          </div>
+          <article class="project reveal">
+            <div class="project-meta"><span class="date">Sep – Dec 2025</span></div>
+            <h3>Basket — Event Manager</h3>
+            <p>
+              Team-built Java event management system with role-based access for admins,
+              organizers and attendees, each with its own workflow and permissions.
+            </p>
+            <ul class="points">
+              <li>Modeled in UML; object-oriented design kept the codebase modular and extensible.</li>
+              <li>Collaborated through Git with branch-based workflow.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>UML</li><li>OOP</li><li>Git</li></ul>
+          </article>
 
-          <div class="item">
-            <div class="time">2025</div>
-            <i class="fa-solid fa-briefcase"></i>
-            <div class="content">
-              <div class="job">Looking for Fresh New Oppurtunities</div>
-              <div class="company">In Edmonton</div>
-              <div class="des">
-                <!-- 15 -->
-                Learning is a continuous process...
-              </div>
+          <article class="project more reveal">
+            <h3>More on GitHub</h3>
+            <p>Ray tracer in C, data-structure games, Python + MySQL apps and other experiments.</p>
+            <div class="links">
+              <a href="https://github.com/Slipstream-Syndicate?tab=repositories" target="_blank" rel="noopener">Browse repositories ↗</a>
             </div>
-          </div>
+          </article>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="tab" id="skill">
-      <div class="container">
-        <div class="list">
-          <div class="item">
-            <i class="fa-brands fa-css3-alt"></i>
-            <div class="name">CSS</div>
-            <div class="des">
-              <!-- 7 -->
-              Normal Proficiency
-            </div>
-          </div>
-
-          <div class="item">
-            <i class="fa-brands fa-html5"></i>
-            <div class="name">HTML5</div>
-            <div class="des">
-              <!-- 7 -->
-              Advanced Proficiency
-            </div>
-          </div>
-
-          <div class="item">
-            <i class="fa-brands fa-js"></i>
-            <div class="name">Javascript</div>
-            <div class="des">
-              <!-- 7 -->
-              Normal Proficiency
-            </div>
-          </div>
-
-          <div class="item">
-            <i class="fa-brands fa-python"></i>
-            <div class="name">Python</div>
-            <div class="des">
-              <!-- 7 -->
-              Advanced Proficiency
-            </div>
-          </div>
-
-          <div class="item">
-            <i class="fa-brands fa-c"></i>
-            <div class="name">C</div>
-            <div class="des">
-              <!-- 7 -->
-              Advanced Proficiency
-            </div>
-          </div>
-
-          <div class="item">
-            <i class="fa-solid fa-database"></i>
-            <div class="name">MySQL</div>
-            <div class="des">
-              <!-- 7 -->
-              Advanced Proficiency
-            </div>
-          </div>
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Background</span>
+          <h2>Experience &amp; Education</h2>
         </div>
-      </div>
-    </div>
 
-    <div class="tab" id="project">
-      <div class="container">
-        <div class="list">
-          <div class="item">
-            <img src="images/project1.jpg" />
-            <div class="index">#1</div>
-            <div class="name">Wifi Password Cracker</div>
-            <div class="des">
-              <!-- 20 -->
-              Attention! This project was made for educational purposes (white
-              coding). Fetches all wireless wifi-networks passwords from cmd via
-              Code. No need to type out statements, just click a button to Run!
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="when">Sep 2023 — Present</span>
+            <div>
+              <h3>University of Alberta</h3>
+              <p class="role">BSc Computing Science, Specialization · Software Practice Co-op</p>
+              <p>4th-year student. Seeking 4, 8, 12 or 16-month co-op/internship terms starting January or May 2027.</p>
             </div>
-            <div class="author">
-              <div class="job">Personal</div>
-              <div class="time">
-                June 7, 2023
-                <i class="fa-regular fa-clock"></i>
-              </div>
+          </li>
+          <li class="reveal">
+            <span class="when">Mar — Apr 2026</span>
+            <div>
+              <h3>MobileCare Southgate</h3>
+              <p class="role">Customer Service &amp; Sales Associate · Edmonton, AB</p>
+              <p>Handled customer issues and sales conversations face-to-face daily, sharpening communication and problem-solving in a client-facing team.</p>
             </div>
-          </div>
-          <div class="item">
-            <img src="images/project2.jpg" />
-            <div class="index">#2</div>
-            <div class="name">Dungeon Escape</div>
-            <div class="des">
-              <!-- 20 -->
-              Created an interactive User-input-based maze escape game. Input is
-              via arrow or WASD keys. Can create custom maps using the Notepad
-              application.
+          </li>
+          <li class="reveal">
+            <span class="when">2023</span>
+            <div>
+              <h3>Awards &amp; Scholarships</h3>
+              <p class="role">University of Alberta</p>
+              <p>International Admission Scholarship · Regional Excellence Scholarship</p>
             </div>
-            <div class="author">
-              <div class="job">Personal</div>
-              <div class="time">
-                May 3, 2024
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
-          </div>
-          <div class="item">
-            <img src="images/project3.jpg" />
-            <div class="index">#3</div>
-            <div class="name">Game Launcher</div>
-            <div class="des">
-              <!-- 20 -->
-              Integrated the following game projects to launch via one one
-              window : MasterMind Game, MyPl, Rock, Paper and Scissors, Shape
-              Controller, Sudoku Solver.
-            </div>
-            <div class="author">
-              <div class="job">Personal</div>
-              <div class="time">
-                June 15, 2023
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
-          </div>
-          <div class="item">
-            <img src="images/project4.jpg" />
-            <div class="index">#4</div>
-            <div class="name">Flask Sort Game</div>
-            <div class="des">
-              <!-- 20 -->
-              Sort chemicals in the flasks (uses bounded queues and bounded
-              stacks). Increased levels to 7.
-            </div>
-            <div class="author">
-              <div class="job">University</div>
-              <div class="time">
-                May 6, 2024
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
-          </div>
+          </li>
+        </ol>
+      </section>
 
-          <div class="item">
-            <img src="images/project5.jpg" />
-            <div class="index">#5</div>
-            <div class="name">User Login Application</div>
-            <div class="des">
-              <!-- 20 -->
-              Collaboration of Python and MySQL. Developed a Personal User Login
-              System.
-            </div>
-            <div class="author">
-              <div class="job">Personal</div>
-              <div class="time">
-                June 14, 2023
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
+      <!-- SKILLS -->
+      <section id="skills" class="section wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Toolkit</span>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Python</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>C</li><li>C++</li><li>SQL</li><li>R</li><li>Assembly</li><li>HTML/CSS</li></ul>
           </div>
-
-          <div class="item">
-            <img src="images/project6.jpg" />
-            <div class="index">#6</div>
-            <div class="name">Bank Database Management</div>
-            <div class="des">
-              <!-- 20 -->
-              Collaboration of Python and MySQL. Performing Manipulations to a
-              unrealistic virtual DB.
-            </div>
-            <div class="author">
-              <div class="job">School</div>
-              <div class="time">
-                March 20, 2023
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
+          <div class="skill-group reveal">
+            <h3>Frameworks</h3>
+            <ul class="tags"><li>React</li><li>Next.js</li><li>React Native</li><li>FastAPI</li><li>Flask</li><li>Express</li><li>Node.js</li><li>Tailwind</li><li>LangChain</li><li>LangGraph</li><li>SQLAlchemy</li><li>Pydantic</li></ul>
           </div>
-
-          <div class="item">
-            <img src="images/project7.jpg" />
-            <div class="index">#7</div>
-            <div class="name">Ray Tracing</div>
-            <div class="des">
-              <!-- 20 -->
-              Create a rendering system and virtual world to cast lighting and
-              shadow effects using Ray tracing in C Programming.
-            </div>
-            <div class="author">
-              <div class="job">University</div>
-              <div class="time">
-                December 8, 2024
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
+          <div class="skill-group reveal">
+            <h3>Data</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Supabase</li><li>Alembic</li><li>BM25 / IR</li></ul>
           </div>
-
-          <div class="item">
-            <img src="images/project8.jpg" />
-            <div class="index">#8</div>
-            <div class="name">Website Building</div>
-            <div class="des">
-              <!-- 20 -->
-              Built Demo School Website with Chatbot Integration for
-              Inter-School Competition.
-            </div>
-            <div class="author">
-              <div class="job">School</div>
-              <div class="time">
-                August 9, 2022
-                <i class="fa-regular fa-clock"></i>
-              </div>
-            </div>
+          <div class="skill-group reveal">
+            <h3>DevOps &amp; Testing</h3>
+            <ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>Azure DevOps</li><li>pytest</li><li>Git</li><li>Netlify</li><li>Render</li><li>Cloudflare R2</li><li>Firebase</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>AI &amp; APIs</h3>
+            <ul class="tags"><li>Gemini API</li><li>Anthropic API</li><li>OpenAI API</li><li>REST</li><li>JWT / bcrypt</li><li>Google Calendar API</li></ul>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="tab" id="contact">
-      <div class="container">
-        <div class="content">
-          <div class="thank text-gradient">Contact Me!</div>
-          <div class="des">
-            <!-- 50 -->
-            Feel free to reach out to me!! Looking forward to have beneficial
-            and trustworthy relations. Please Note : I will block you if you
-            spam email or call me. I will do my best to take out my time and
-            address you all. If I do not reply, understand I am occupied. Thanks
-            for visiting!
-            <br />
-            <a data-tab="intro" class="text-gradient">See My Intro</a>
-          </div>
-          <div class="list">
-            <div class="item">
-              <i class="fa-solid fa-phone"></i>
-              +1 (780) 716 4130
-            </div>
-
-            <div class="item">
-              <i class="fa-regular fa-envelope"></i>
-              abbasit0207@gmail.com
-            </div>
-
-            <div class="item">
-              <i class="fa-brands fa-instagram"></i>
-              @highstakesgamer933
-            </div>
-          </div>
-          <div class="btn-sm">
-            <a
-              href="https://docs.google.com/document/d/1DvBdtoR_roSJ8ApzpO5gnYILZKi80lVI30ccPYunE_o/edit?usp=sharing"
-              class="btn"
-              >Download CV</a
-            >
-            <div class="sm">
-              <a href="https://github.com/Slipstream-Syndicate?tab=repositories"
-                ><i class="bx bxl-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/abdul-basit-004020709m/?trk=opento_sprofile_goalscard"
-                ><i class="bx bxl-linkedin"></i
-              ></a>
-            </div>
+      <!-- CONTACT -->
+      <section id="contact" class="section wrap contact">
+        <div class="reveal">
+          <span class="eyebrow">04 — Contact</span>
+          <h2>Let’s build something.</h2>
+          <p class="lede">
+            I’m looking for co-op and internship roles starting January or May 2027.
+            The fastest way to reach me is email.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="mailto:abbasit0207@gmail.com">abbasit0207@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/abdul-basit-004020709m/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/Slipstream-Syndicate" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <span>© <span id="year"></span> Abdul Basit · Edmonton, AB</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
 
     <script src="app.js"></script>
   </body>
